@@ -265273,7 +265273,7 @@
               "letterGrade": "A"
             }
           ],
-          "fetchedAt": "2026-12-07T09:00"
+          "fetchedAt": "2026-12-07T16:30"
         }
       },
       "shortNames": {
@@ -633876,6 +633876,311 @@
               "letterGrade": "B"
             },
             {
+              "name": "CHILD DEVELOP",
+              "teacher": "Resh, H",
+              "categories": [
+                {
+                  "name": "Assessment (Summative)",
+                  "weight": 50.0,
+                  "earned": 488.0,
+                  "possible": 500.0,
+                  "assignments": [
+                    {
+                      "name": "Weekend w/ REAL Care Baby",
+                      "earned": 88.0,
+                      "possible": 100,
+                      "due": "12/05/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Formative Lockdown - Ounce of Prevention Video",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "11/20/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Gingerbread Pregnancy Anatomy Project",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "11/17/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "My Pregnancy Plate",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "11/11/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Prenatal Development Stations Assessment",
+                      "earned": 100.0,
+                      "possible": 100,
+                      "due": "11/11/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Female Reproductive System Matching",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "10/31/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false,
+                      "note": "Went over as a whole class"
+                    },
+                    {
+                      "name": "Venn Diagram M/E/HS",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "09/25/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "REAL Care Baby Quiz",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "09/09/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Theorist Foldable",
+                      "earned": 100.0,
+                      "possible": 100,
+                      "due": "09/03/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Bell Work Theorist",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/28/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Piaget Comic Strip",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/22/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Areas of Development Assessment",
+                      "earned": 100.0,
+                      "possible": 100,
+                      "due": "08/17/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Maslow Hierarchy",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/13/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "PEIS - Areas of Development ",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/05/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    }
+                  ]
+                },
+                {
+                  "name": "Assignment (Formative)",
+                  "weight": 40.0,
+                  "earned": 160.0,
+                  "possible": 160.0,
+                  "assignments": [
+                    {
+                      "name": "Placenta Fill in the Blanks",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "11/11/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Prenatal Development & Maternal Health",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "11/07/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Weekly Reflection 10/30",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "10/31/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Professional Dress Formative Lockdown Quiz",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "10/30/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Professional Dress Doll",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "10/29/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Day 2, 3, 4, 5, 6, 7 Theorist GC Lessons",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "09/26/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Dice Dice Baby",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "09/19/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Heredity & Environment GC Lesson",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "09/17/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "REAL Care Baby Parent Permission Form",
+                      "earned": null,
+                      "possible": 0,
+                      "due": "09/12/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Day 1 Areas of Development GC Lesson",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "09/10/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Heredity & Environment Worksheet",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "09/04/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Professional Skills Reading worksheets",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/22/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Weekly Reflection",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/22/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Scenario Annotation A of D",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/11/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false,
+                      "note": "Completed with partners"
+                    },
+                    {
+                      "name": "8/7 Reflection",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/08/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "All About Me Onesie",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/07/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "7/31 Reflection",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "08/01/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    }
+                  ]
+                }
+              ],
+              "weightedPct": 0.9866,
+              "letterGrade": "A"
+            },
+            {
               "name": "CONCERT BAND I",
               "teacher": "Kozacek, M",
               "categories": [
@@ -634619,311 +634924,6 @@
               "letterGrade": "A"
             },
             {
-              "name": "EARLY CHILDHOOD-CHILD DEVELOP",
-              "teacher": "Resh, H",
-              "categories": [
-                {
-                  "name": "Assessment (Summative)",
-                  "weight": 50.0,
-                  "earned": 488.0,
-                  "possible": 500.0,
-                  "assignments": [
-                    {
-                      "name": "Weekend w/ REAL Care Baby",
-                      "earned": 88.0,
-                      "possible": 100,
-                      "due": "12/05/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Formative Lockdown - Ounce of Prevention Video",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "11/20/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Gingerbread Pregnancy Anatomy Project",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "11/17/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "My Pregnancy Plate",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "11/11/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Prenatal Development Stations Assessment",
-                      "earned": 100.0,
-                      "possible": 100,
-                      "due": "11/11/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Female Reproductive System Matching",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "10/31/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false,
-                      "note": "Went over as a whole class"
-                    },
-                    {
-                      "name": "Venn Diagram M/E/HS",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "09/25/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "REAL Care Baby Quiz",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "09/09/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Theorist Foldable",
-                      "earned": 100.0,
-                      "possible": 100,
-                      "due": "09/03/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Bell Work Theorist",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/28/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Piaget Comic Strip",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/22/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Areas of Development Assessment",
-                      "earned": 100.0,
-                      "possible": 100,
-                      "due": "08/17/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Maslow Hierarchy",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/13/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "PEIS - Areas of Development ",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/05/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    }
-                  ]
-                },
-                {
-                  "name": "Assignment (Formative)",
-                  "weight": 40.0,
-                  "earned": 160.0,
-                  "possible": 160.0,
-                  "assignments": [
-                    {
-                      "name": "Placenta Fill in the Blanks",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "11/11/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Prenatal Development & Maternal Health",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "11/07/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Weekly Reflection 10/30",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "10/31/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Professional Dress Formative Lockdown Quiz",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "10/30/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Professional Dress Doll",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "10/29/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Day 2, 3, 4, 5, 6, 7 Theorist GC Lessons",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "09/26/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Dice Dice Baby",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "09/19/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Heredity & Environment GC Lesson",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "09/17/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "REAL Care Baby Parent Permission Form",
-                      "earned": null,
-                      "possible": 0,
-                      "due": "09/12/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Day 1 Areas of Development GC Lesson",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "09/10/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Heredity & Environment Worksheet",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "09/04/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Professional Skills Reading worksheets",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/22/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Weekly Reflection",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/22/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Scenario Annotation A of D",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/11/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false,
-                      "note": "Completed with partners"
-                    },
-                    {
-                      "name": "8/7 Reflection",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/08/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "All About Me Onesie",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/07/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "7/31 Reflection",
-                      "earned": 10.0,
-                      "possible": 10,
-                      "due": "08/01/2026",
-                      "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    }
-                  ]
-                }
-              ],
-              "weightedPct": 0.9866,
-              "letterGrade": "A"
-            },
-            {
               "name": "HONORS BIOLOGY",
               "teacher": "Dubas, D",
               "categories": [
@@ -635260,6 +635260,15 @@
                   "possible": 1000.0,
                   "assignments": [
                     {
+                      "name": "2.2 Summative Check (Gilgamesh, Exam, Cloud)",
+                      "earned": null,
+                      "possible": 100,
+                      "due": "12/08/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
                       "name": "W.2 Odyssey Journey Writing Midpoint",
                       "earned": 71.0,
                       "possible": 100,
@@ -635377,9 +635386,19 @@
                 {
                   "name": "Assignment (Formative)",
                   "weight": 40.0,
-                  "earned": 1276.0,
-                  "possible": 1600.0,
+                  "earned": 1347.0,
+                  "possible": 1700.0,
                   "assignments": [
+                    {
+                      "name": "2.2.1 Figurative Language Check",
+                      "earned": 71.0,
+                      "possible": 100,
+                      "due": "12/05/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false,
+                      "note": "original score: 71"
+                    },
                     {
                       "name": "Book Club Discussions (week 1)",
                       "earned": 0.0,
@@ -635387,7 +635406,8 @@
                       "due": "11/28/2026",
                       "active": true,
                       "missing": false,
-                      "incomplete": false
+                      "incomplete": false,
+                      "note": "original score: 0"
                     },
                     {
                       "name": "2.2.3 Fahrenheit Comprehension Check (Part 1)",
@@ -635400,7 +635420,7 @@
                       "note": "original score: 60"
                     },
                     {
-                      "name": "2.2.1 Word Choice -> Mood & Meaning",
+                      "name": "2.2.2 Word Choice -> Mood & Meaning",
                       "earned": null,
                       "possible": 100,
                       "due": "11/18/2026",
@@ -635568,11 +635588,11 @@
                   ]
                 }
               ],
-              "weightedPct": 0.8016,
+              "weightedPct": 0.7993,
               "letterGrade": "B"
             }
           ],
-          "fetchedAt": "2026-12-07T09:00"
+          "fetchedAt": "2026-12-07T16:30"
         }
       },
       "shortNames": {
