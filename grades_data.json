@@ -266078,7 +266078,7 @@
               "letterGrade": "A"
             }
           ],
-          "fetchedAt": "2026-12-08T09:00"
+          "fetchedAt": "2026-12-08T16:30"
         }
       },
       "shortNames": {
@@ -636415,7 +636415,7 @@
                       "name": "Unit 4 Summative Assessment",
                       "earned": null,
                       "possible": 100,
-                      "due": "12/09/2026",
+                      "due": "12/11/2026",
                       "active": true,
                       "missing": false,
                       "incomplete": false
@@ -636521,20 +636521,20 @@
                       "incomplete": false
                     },
                     {
+                      "name": "Unit 4 Notes Packet",
+                      "earned": null,
+                      "possible": 10,
+                      "due": "12/11/2026",
+                      "active": false,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
                       "name": "Unit 1 Semester Review Worksheet",
                       "earned": null,
                       "possible": 0,
                       "due": "12/10/2026",
                       "active": true,
-                      "missing": false,
-                      "incomplete": false
-                    },
-                    {
-                      "name": "Unit 4 Notes Packet",
-                      "earned": null,
-                      "possible": 10,
-                      "due": "12/09/2026",
-                      "active": false,
                       "missing": false,
                       "incomplete": false
                     },
@@ -638314,6 +638314,24 @@
                   "possible": 700.0,
                   "assignments": [
                     {
+                      "name": "Wildebeest unit assessment",
+                      "earned": null,
+                      "possible": 100,
+                      "due": "12/11/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Wildebeest unit check",
+                      "earned": null,
+                      "possible": 100,
+                      "due": "12/09/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
                       "name": "Unit 2 assessment",
                       "earned": 67.0,
                       "possible": 100,
@@ -638767,12 +638785,12 @@
                 {
                   "name": "Assignment (Formative)",
                   "weight": 40.0,
-                  "earned": 1347.0,
+                  "earned": 1459.0,
                   "possible": 1700.0,
                   "assignments": [
                     {
                       "name": "2.2.1 Figurative Language Check",
-                      "earned": 71.0,
+                      "earned": 81.0,
                       "possible": 100,
                       "due": "12/05/2026",
                       "active": true,
@@ -638792,7 +638810,7 @@
                     },
                     {
                       "name": "2.2.3 Fahrenheit Comprehension Check (Part 1)",
-                      "earned": 60.0,
+                      "earned": 81.0,
                       "possible": 100,
                       "due": "11/19/2026",
                       "active": true,
@@ -638802,11 +638820,11 @@
                     },
                     {
                       "name": "2.2.2 Word Choice -> Mood & Meaning",
-                      "earned": null,
+                      "earned": 81.0,
                       "possible": 100,
                       "due": "11/18/2026",
                       "active": true,
-                      "missing": true,
+                      "missing": false,
                       "incomplete": false,
                       "note": "original score: M"
                     },
@@ -638969,11 +638987,11 @@
                   ]
                 }
               ],
-              "weightedPct": 0.7996,
+              "weightedPct": 0.8289,
               "letterGrade": "B"
             }
           ],
-          "fetchedAt": "2026-12-08T09:00"
+          "fetchedAt": "2026-12-08T16:30"
         }
       },
       "shortNames": {
