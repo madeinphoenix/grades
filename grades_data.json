@@ -272518,7 +272518,7 @@
               "letterGrade": "A"
             }
           ],
-          "fetchedAt": "2026-12-16T09:00"
+          "fetchedAt": "2026-12-16T16:30"
         }
       },
       "shortNames": {
@@ -665239,12 +665239,12 @@
                 {
                   "name": "Final Exam",
                   "weight": 10.0,
-                  "earned": 0.0,
-                  "possible": 0.0,
+                  "earned": 84.0,
+                  "possible": 100.0,
                   "assignments": [
                     {
                       "name": "Semester 1 Final Exam",
-                      "earned": null,
+                      "earned": 84.0,
                       "possible": 100,
                       "due": "12/17/2026",
                       "active": true,
@@ -665254,7 +665254,7 @@
                   ]
                 }
               ],
-              "weightedPct": 0.9434,
+              "weightedPct": 0.9331,
               "letterGrade": "A"
             },
             {
@@ -665651,7 +665651,7 @@
                 {
                   "name": "Assessment (Summative)",
                   "weight": 50.0,
-                  "earned": 348.5,
+                  "earned": 389.5,
                   "possible": 600.0,
                   "assignments": [
                     {
@@ -665674,11 +665674,11 @@
                     },
                     {
                       "name": "2Q Music Theory Assessment",
-                      "earned": null,
+                      "earned": 41.0,
                       "possible": 50,
                       "due": "12/12/2026",
                       "active": true,
-                      "missing": true,
+                      "missing": false,
                       "incomplete": false
                     },
                     {
@@ -666088,7 +666088,7 @@
                   ]
                 }
               ],
-              "weightedPct": 0.7109,
+              "weightedPct": 0.7488,
               "letterGrade": "C"
             },
             {
@@ -666820,6 +666820,24 @@
                   "possible": 1100.0,
                   "assignments": [
                     {
+                      "name": "Fahrenheit 451 Socratic Seminar (Speaking Final)",
+                      "earned": null,
+                      "possible": 100,
+                      "due": "12/15/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "W.2 F451 Journey Final Writing",
+                      "earned": null,
+                      "possible": 100,
+                      "due": "12/12/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
                       "name": "2.2 Summative Check (Gilgamesh, Exam, Cloud)",
                       "earned": 81.0,
                       "possible": 100,
@@ -667153,7 +667171,7 @@
               "letterGrade": "B"
             }
           ],
-          "fetchedAt": "2026-12-16T09:00"
+          "fetchedAt": "2026-12-16T16:30"
         }
       },
       "shortNames": {
