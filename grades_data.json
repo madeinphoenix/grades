@@ -273323,7 +273323,7 @@
               "letterGrade": "A"
             }
           ],
-          "fetchedAt": "2026-12-17T09:00"
+          "fetchedAt": "2026-12-17T16:30"
         }
       },
       "shortNames": {
@@ -668990,9 +668990,27 @@
                 {
                   "name": "Assignment (Formative)",
                   "weight": 40.0,
-                  "earned": 188.0,
-                  "possible": 210.0,
+                  "earned": 198.0,
+                  "possible": 220.0,
                   "assignments": [
+                    {
+                      "name": "End of the Semester Reflection Gingerbread PS",
+                      "earned": 10.0,
+                      "possible": 10,
+                      "due": "12/17/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
+                    {
+                      "name": "Preschool Challenge",
+                      "earned": null,
+                      "possible": 0,
+                      "due": "12/17/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
                     {
                       "name": "Chp 4 Review",
                       "earned": 0.0,
@@ -669200,7 +669218,7 @@
                   "name": "Final Exam",
                   "weight": 10.0,
                   "earned": 188.0,
-                  "possible": 200.0,
+                  "possible": 300.0,
                   "assignments": [
                     {
                       "name": "Final REAL Care Baby Project",
@@ -669208,8 +669226,9 @@
                       "possible": 100,
                       "due": "12/15/2026",
                       "active": true,
-                      "missing": false,
-                      "incomplete": false
+                      "missing": true,
+                      "incomplete": false,
+                      "note": "need access"
                     },
                     {
                       "name": "Real Care Baby Video/Packet/Care Log & Parent Eval",
@@ -669232,7 +669251,7 @@
                   ]
                 }
               ],
-              "weightedPct": 0.947,
+              "weightedPct": 0.9176,
               "letterGrade": "A"
             },
             {
@@ -669689,7 +669708,7 @@
                 {
                   "name": "Assessment (Summative)",
                   "weight": 50.0,
-                  "earned": 894.0,
+                  "earned": 906.0,
                   "possible": 915.0,
                   "assignments": [
                     {
@@ -669730,12 +669749,13 @@
                     },
                     {
                       "name": "Memory Check - 11/20",
-                      "earned": 38.0,
+                      "earned": 50.0,
                       "possible": 50,
                       "due": "11/21/2026",
                       "active": true,
                       "missing": false,
-                      "incomplete": false
+                      "incomplete": false,
+                      "note": "grade replaced by concert"
                     },
                     {
                       "name": "Sight-reading Factory 11/13",
@@ -669852,9 +669872,18 @@
                 {
                   "name": "Assignment (Formative)",
                   "weight": 40.0,
-                  "earned": 260.0,
-                  "possible": 310.0,
+                  "earned": 335.0,
+                  "possible": 360.0,
                   "assignments": [
+                    {
+                      "name": "Q2 Concert Reflection",
+                      "earned": 50.0,
+                      "possible": 50,
+                      "due": "12/17/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
                     {
                       "name": "Rehearsal Skills 1.17",
                       "earned": null,
@@ -669866,11 +669895,11 @@
                     },
                     {
                       "name": "Rehearsal Skills 1.16",
-                      "earned": null,
+                      "earned": 25.0,
                       "possible": 25,
                       "due": "12/05/2026",
                       "active": true,
-                      "missing": true,
+                      "missing": false,
                       "incomplete": false
                     },
                     {
@@ -670009,9 +670038,26 @@
                       "incomplete": false
                     }
                   ]
+                },
+                {
+                  "name": "Final Exam",
+                  "weight": 10.0,
+                  "earned": 250.0,
+                  "possible": 250.0,
+                  "assignments": [
+                    {
+                      "name": "Q2 Concert",
+                      "earned": 250.0,
+                      "possible": 250,
+                      "due": "12/16/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    }
+                  ]
                 }
               ],
-              "weightedPct": 0.9155,
+              "weightedPct": 0.9673,
               "letterGrade": "A"
             },
             {
@@ -670382,12 +670428,12 @@
                 {
                   "name": "Final Exam",
                   "weight": 10.0,
-                  "earned": 0.0,
-                  "possible": 0.0,
+                  "earned": 64.0,
+                  "possible": 100.0,
                   "assignments": [
                     {
                       "name": "Final exam",
-                      "earned": null,
+                      "earned": 64.0,
                       "possible": 100,
                       "due": "12/19/2026",
                       "active": true,
@@ -670397,7 +670443,7 @@
                   ]
                 }
               ],
-              "weightedPct": 0.8156,
+              "weightedPct": 0.798,
               "letterGrade": "B"
             },
             {
@@ -670407,9 +670453,18 @@
                 {
                   "name": "Assessment (Summative)",
                   "weight": 50.0,
-                  "earned": 886.0,
-                  "possible": 1100.0,
+                  "earned": 963.0,
+                  "possible": 1200.0,
                   "assignments": [
+                    {
+                      "name": "Q2 CUA",
+                      "earned": 77.0,
+                      "possible": 100,
+                      "due": "12/17/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    },
                     {
                       "name": "Fahrenheit 451 Socratic Seminar (Speaking Final)",
                       "earned": null,
@@ -670756,13 +670811,30 @@
                       "note": "original score: 71"
                     }
                   ]
+                },
+                {
+                  "name": "Final Exam",
+                  "weight": 10.0,
+                  "earned": 0.0,
+                  "possible": 0.0,
+                  "assignments": [
+                    {
+                      "name": "Semester 1 District Final",
+                      "earned": null,
+                      "possible": 100,
+                      "due": "12/19/2026",
+                      "active": true,
+                      "missing": false,
+                      "incomplete": false
+                    }
+                  ]
                 }
               ],
-              "weightedPct": 0.8289,
+              "weightedPct": 0.8272,
               "letterGrade": "B"
             }
           ],
-          "fetchedAt": "2026-12-17T09:00"
+          "fetchedAt": "2026-12-17T16:30"
         }
       },
       "shortNames": {
